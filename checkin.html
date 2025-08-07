@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Check-in</title>
+    <link rel="stylesheet" href="checkin.css">
+</head>
+<body>
+    <div class="checkin-container">
+        <h1>Flight Check-In</h1>
+        <p>Please enter your booking details to check in for your flight.</p>
+
+        <form class="checkin-form">
+            <div class="form-group">
+                <label for="bookingReference">Booking Reference</label>
+                <input type="text" id="bookingReference" name="bookingReference" placeholder="Enter your booking reference" required>
+            </div>
+
+            <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" required>
+            </div>
+
+            <input type="submit" value="Check In" class="checkin-button">
+        </form>
+    </div>
+</body>
+</html>

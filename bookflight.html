@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Flight</title>
+    <link rel="stylesheet" href="bookflight.css">
+</head>
+<body>
+    <div class="booking-container">
+        <h1>Book Your Flight</h1>
+        <p>Enter your flight details to find the best options for your trip.</p>
+
+        <form class="booking-form">
+            <div class="form-group">
+                <label for="from">From</label>
+                <input type="text" id="from" name="from" placeholder="Departure city or airport" required>
+            </div>
+
+            <div class="form-group">
+                <label for="to">To</label>
+                <input type="text" id="to" name="to" placeholder="Destination city or airport" required>
+            </div>
+
+            <div class="form-group">
+                <label for="departureDate">Departure Date</label>
+                <input type="date" id="departureDate" name="departureDate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="returnDate">Return Date</label>
+                <input type="date" id="returnDate" name="returnDate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="passengers">Passengers</label>
+                <input type="number" id="passengers" name="passengers" min="1" value="1" required>
+            </div>
+            <div class="form-group">
+                <label for="class">Class of Travel</label>
+                <select id="class" name="class" required>
+                    <option value="">Select Class</option>
+                    <option value="economy">Economy</option>
+                    <option value="business">Business</option>
+                    <option value="first">First Class</option>
+                    <option value="premium">Premium</option>
+                    <option value="luxury">Luxury</option>
+                    <option value="vip">VIP</option>
+                    <option value="executive">Executive</option>
+                    <option value="premium_executive">Premium Executive</option>
+                    <option value="coach">Coach</option>
+                    <option value="suite">Suite</option>
+                    <option value="premier_suite">Premier Suite</option>
+                    <option value="deluxe_suite">Deluxe Suite</option>
+                </select>
+            </div>
+
+            <input type="submit" value="Search Flights" class="search-button">
+
+    </form>
+    </div>
+</body>
+</html>

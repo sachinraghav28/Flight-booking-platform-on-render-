@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.flight-status-tracker {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+.flight-status-tracker h2 {
+    font-size: 28px;
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+.flight-status-tracker p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.status-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.status-form label {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+    align-self: flex-start;
+}
+
+.status-form input[type="text"],
+.status-form input[type="date"] {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.track-button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.track-button:hover {
+    background-color: #218838;
+}
+
+.status-result {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.status-result p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+@media (max-width: 480px) {
+    .flight-status-tracker {
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .status-form input[type="text"], .status-form input[type="date"] {
+        font-size: 12px;
+    }
+
+    .track-button {
+        font-size: 14px;
+    }
+}

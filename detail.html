@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Booking Navigation</title>
+    <link rel="stylesheet" href="detail.css">
+</head>
+<body>
+    <nav>
+        <ul class="nav-links">
+        
+            <li class="dropdown">
+                <a href="#" class="nav-link">Staff & Customer Details</a>
+                <ul class="dropdown-menu">
+                    <li><a href="stafflogin.html">Staff Login</a></li>
+                    <li><a href="#">Customer Login</a></li>
+                    <li><a href="#">Employee Portal</a></li>
+                    <li><a href="#">Customer Support</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <script>
+       
+        const dropdown = document.querySelector('.dropdown');
+        const dropdownMenu = document.querySelector('.dropdown-menu');
+
+        dropdown.addEventListener('mouseenter', () => {
+            dropdownMenu.style.display = 'block';
+        });
+
+        dropdown.addEventListener('mouseleave', () => {
+            dropdownMenu.style.display = 'none';
+        });
+    </script>
+</body>
+</html>

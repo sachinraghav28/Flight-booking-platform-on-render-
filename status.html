@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Status Tracker</title>
+    <link rel="stylesheet" href="status.css">
+</head>
+<body>
+
+  
+    <section class="flight-status-tracker">
+        <h2>Track Your Flight Status</h2>
+        <p>Enter your flight details to check the current status of your flight.</p>
+
+        <form class="status-form">
+            <label for="flight-number">Flight Number</label>
+            <input type="text" id="flight-number" name="flight-number" placeholder="e.g. AB1234" required>
+
+            <label for="flight-date">Flight Date</label>
+            <input type="date" id="flight-date" name="flight-date" required>
+
+            <button type="submit" class="track-button">Check Status</button>
+        </form>
+
+        <div class="status-result">
+  
+            <p>Flight Status will be displayed here.</p>
+        </div>
+    </section>
+    
+
+</body>
+</html>
